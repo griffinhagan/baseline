@@ -1,5 +1,6 @@
-# baseline
-machine learning tool for finding baseline data on writing to show any future stylistic deviations. currently ARM64 only.
+# Baseline
+An offline machine learning tool for finding baseline data on writing to show any future stylistic deviations. currently ARM64 on macOS only.
+Written on an M4 Mac running MacOS 27.3
 
 
 TO INSTALL:
